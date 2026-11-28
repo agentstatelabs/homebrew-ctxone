@@ -3,28 +3,28 @@
 class Ctxone < Formula
   desc "Persistent, searchable, accountable memory for AI agents"
   homepage "https://github.com/agentstatelabs/ctxone"
-  version "1.4.0"
+  version "1.4.1"
   license "BUSL-1.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/agentstatelabs/ctxone-releases/releases/download/v1.4.0/ctxone-v1.4.0-aarch64-apple-darwin.tar.gz"
-      sha256 "ba23df3e4474bc7d9d8e479b9e606c9facb8c11def224156f37edf73c842f41b"
+      url "https://github.com/agentstatelabs/ctxone-releases/releases/download/v1.4.1/ctxone-v1.4.1-aarch64-apple-darwin.tar.gz"
+      sha256 "0caa3630a310134592cb07a941e9685bbca3d7e403f621aa52aedb3e536e3c0c"
     end
     on_intel do
-      url "https://github.com/agentstatelabs/ctxone-releases/releases/download/v1.4.0/ctxone-v1.4.0-x86_64-apple-darwin.tar.gz"
-      sha256 "5b65f0d9a20ed41e6764345e9dec7a1340fabd75af6f25e05d6a87bcf4afb8a2"
+      url "https://github.com/agentstatelabs/ctxone-releases/releases/download/v1.4.1/ctxone-v1.4.1-x86_64-apple-darwin.tar.gz"
+      sha256 "37a44512e19fafb4abdc6ee0d362bdbd5f57900ddc0ef2a4977b57f97b1445be"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/agentstatelabs/ctxone-releases/releases/download/v1.4.0/ctxone-v1.4.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "fafa4f1af24bef65726aa1a32553849daca1b0ae3553d795b8555eda35468899"
+      url "https://github.com/agentstatelabs/ctxone-releases/releases/download/v1.4.1/ctxone-v1.4.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "304f1978115eb51788d2db1c9a6bd829c70df492784421210b3214c5be9d6835"
     end
     on_arm do
-      url "https://github.com/agentstatelabs/ctxone-releases/releases/download/v1.4.0/ctxone-v1.4.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "90c6fa57cd9bcdcca5f89f89b6ce09e5c3a3abac118ef1ae983bbb7eda2cac23"
+      url "https://github.com/agentstatelabs/ctxone-releases/releases/download/v1.4.1/ctxone-v1.4.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "372bdb72f706a78940ef107689b849fed8d24b5671441cdca28568d7e31f6dcb"
     end
   end
 
