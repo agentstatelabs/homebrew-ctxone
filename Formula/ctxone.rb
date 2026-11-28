@@ -3,28 +3,28 @@
 class Ctxone < Formula
   desc "Persistent, searchable, accountable memory for AI agents"
   homepage "https://github.com/agentstatelabs/ctxone"
-  version "1.3.2"
+  version "1.4.0"
   license "BUSL-1.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/agentstatelabs/ctxone-releases/releases/download/v1.3.2/ctxone-v1.3.2-aarch64-apple-darwin.tar.gz"
-      sha256 "549c80e9ef1c91834249da5e1efb9e33df1f9ae7bccd3ab210f7ad5a303fc37f"
+      url "https://github.com/agentstatelabs/ctxone-releases/releases/download/v1.4.0/ctxone-v1.4.0-aarch64-apple-darwin.tar.gz"
+      sha256 "ba23df3e4474bc7d9d8e479b9e606c9facb8c11def224156f37edf73c842f41b"
     end
     on_intel do
-      url "https://github.com/agentstatelabs/ctxone-releases/releases/download/v1.3.2/ctxone-v1.3.2-x86_64-apple-darwin.tar.gz"
-      sha256 "804fee25e95db7d8a287e9fb235e36b5520edb0f5bb77feefed728d4d81eb4a9"
+      url "https://github.com/agentstatelabs/ctxone-releases/releases/download/v1.4.0/ctxone-v1.4.0-x86_64-apple-darwin.tar.gz"
+      sha256 "5b65f0d9a20ed41e6764345e9dec7a1340fabd75af6f25e05d6a87bcf4afb8a2"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/agentstatelabs/ctxone-releases/releases/download/v1.3.2/ctxone-v1.3.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "dfba911caace0c0b7419d7bbf988d117e39cc943514456cc885ad22a0882be42"
+      url "https://github.com/agentstatelabs/ctxone-releases/releases/download/v1.4.0/ctxone-v1.4.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "fafa4f1af24bef65726aa1a32553849daca1b0ae3553d795b8555eda35468899"
     end
     on_arm do
-      url "https://github.com/agentstatelabs/ctxone-releases/releases/download/v1.3.2/ctxone-v1.3.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "787df345dbcf78d5b29ce98b5762e2e3c1b5d1f9ca39fb39e7bed6362eb50c40"
+      url "https://github.com/agentstatelabs/ctxone-releases/releases/download/v1.4.0/ctxone-v1.4.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "90c6fa57cd9bcdcca5f89f89b6ce09e5c3a3abac118ef1ae983bbb7eda2cac23"
     end
   end
 
