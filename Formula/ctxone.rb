@@ -3,28 +3,28 @@
 class Ctxone < Formula
   desc "Persistent, searchable, accountable memory for AI agents"
   homepage "https://github.com/agentstatelabs/ctxone"
-  version "1.4.1"
+  version "1.4.2"
   license "BUSL-1.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/agentstatelabs/ctxone-releases/releases/download/v1.4.1/ctxone-v1.4.1-aarch64-apple-darwin.tar.gz"
-      sha256 "0caa3630a310134592cb07a941e9685bbca3d7e403f621aa52aedb3e536e3c0c"
+      url "https://github.com/agentstatelabs/ctxone-releases/releases/download/v1.4.2/ctxone-v1.4.2-aarch64-apple-darwin.tar.gz"
+      sha256 "84ed2267e5da9a8105057943bf1987e2d01cfb2df735a3fc022a23b74193b612"
     end
     on_intel do
-      url "https://github.com/agentstatelabs/ctxone-releases/releases/download/v1.4.1/ctxone-v1.4.1-x86_64-apple-darwin.tar.gz"
-      sha256 "37a44512e19fafb4abdc6ee0d362bdbd5f57900ddc0ef2a4977b57f97b1445be"
+      url "https://github.com/agentstatelabs/ctxone-releases/releases/download/v1.4.2/ctxone-v1.4.2-x86_64-apple-darwin.tar.gz"
+      sha256 "865798095f04a4b7724ba7bde32dd1d70c7b58632204d18c1daed1628dc25ff2"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/agentstatelabs/ctxone-releases/releases/download/v1.4.1/ctxone-v1.4.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "304f1978115eb51788d2db1c9a6bd829c70df492784421210b3214c5be9d6835"
+      url "https://github.com/agentstatelabs/ctxone-releases/releases/download/v1.4.2/ctxone-v1.4.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "65468454abf91a4312dee8d8433db3574632cbe9b48f9bd5ea11855f05031d28"
     end
     on_arm do
-      url "https://github.com/agentstatelabs/ctxone-releases/releases/download/v1.4.1/ctxone-v1.4.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "372bdb72f706a78940ef107689b849fed8d24b5671441cdca28568d7e31f6dcb"
+      url "https://github.com/agentstatelabs/ctxone-releases/releases/download/v1.4.2/ctxone-v1.4.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a6f7d9c2fa41a127339cc02a8ad858752e61c08ae26ceb4124d1d9d58d87e117"
     end
   end
 
